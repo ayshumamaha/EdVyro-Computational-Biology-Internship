@@ -53,16 +53,16 @@ The fictional dataset contains:
 
 The logistic growth model is represented by:
 
-\[
-OD(t)=\frac{K}{1+\exp[-r(t-t_0)]}
-\]
+$$
+OD(t) = \frac{K}{1 + \exp[-r(t-t_0)]}
+$$
 
 Where:
 
-- \(K\) is the carrying capacity.
-- \(r\) is the growth-rate parameter.
-- \(t_0\) is the midpoint of the fitted growth curve.
-- \(OD(t)\) is the predicted optical density.
+- $K$ is the carrying capacity.
+- $r$ is the growth-rate parameter.
+- $t_0$ is the midpoint of the fitted growth curve.
+- $OD(t)$ is the predicted optical density.
 
 Lag time is estimated separately using a consistent interpretation of the fitted curve.
 
